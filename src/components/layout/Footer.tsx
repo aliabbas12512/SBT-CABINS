@@ -92,6 +92,15 @@ export function Footer({ edition, locale }: { edition: Edition; locale: Locale }
           <p className="pt-2">
             © <span className="num">{year}</span> {company.brand}. {d.footer.rights}
           </p>
+          <p>
+            {locale === "ar" ? "جزء من " : "Part of "}
+            <a href="https://sbt-website-agency-ksa.vercel.app/" target="_blank" rel="noopener noreferrer" className="font-semibold text-ink-2 underline-offset-4 transition hover:text-accent hover:underline">
+              SBT SERVICES LTD
+            </a>
+            {locale === "ar"
+              ? " — شركة مسجلة في إنجلترا وويلز، رقم الشركة 17621598. الرئيس التنفيذي: علي عباس."
+              : " — registered in England and Wales, company number 17621598. Chief Executive Officer: Ali Abbas."}
+          </p>
         </div>
       </div>
     </footer>
